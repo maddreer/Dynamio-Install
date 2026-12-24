@@ -1,7 +1,7 @@
 {
-  "build": 37,
+  "build": 38,
   "file": "Dynamio-Setup.exe",
-  "size": 14815390,
-  "sha256": "5e43f980b9e8f16aa468a4d22abb63f1373734cb8e27301f59322fc8ce22c59d",
-  "notes": "- The start menu now stays open after you pin an app from it, so you can pin several in a row. Right-click an app in the results, choose \"Pin to dock\", and it stays up. (\"Open\" still launches and closes it.)\n"
+  "size": 14816431,
+  "sha256": "2137e786ac89a9b579106dec5d7885818ba262f4b77600642a4d357372642624",
+  "notes": "- Added a \"+\" button next to the desktop numbers on the bar. Click it to make a new virtual desktop and jump to it -- a mouse shortcut for Ctrl+Win+D.\n"
 }
