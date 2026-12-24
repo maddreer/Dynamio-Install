@@ -1,7 +1,7 @@
 {
-  "build": 32,
+  "build": 33,
   "file": "Dynamio-Setup.exe",
-  "size": 14815023,
-  "sha256": "d34fe11fe16f74a06526a3187027c019ab72beef0628b102ed7bab9935d442c8",
-  "notes": "- Updates now come from a public installer repository, so people you share the build with can download it and get updates without a GitHub account or key. Your source stays private. Adding a key is now optional, only to also receive your own private test builds\n- Repair on the Updates page: if Windows or an antivirus removes any of Dynamio's tools, it fetches a fresh, checksum-verified copy from GitHub and puts them back, with their shortcuts and registry entries. The page also shows which tools are missing\n- Camera window: the page around your cameras is dark by default; the moon button switches it\n- The bar and dock size themselves to each monitor, so they look the same on a 1080p screen as on the ultrawide. Customize has an \"Other screens\" slider\n"
+  "size": 14815719,
+  "sha256": "563d731f3bac5216ade966a9c02b2914ad4fe42d44f7cce51fce24f428e8b21d",
+  "notes": "- Packaged apps like Windows Settings now show their real icon in the dock instead of a blank square. The dock reads the icon from the app itself (what the Start menu shows) when it isn't in the program file\n"
 }
