@@ -1,7 +1,7 @@
 {
-  "build": 39,
+  "build": 40,
   "file": "Dynamio-Setup.exe",
-  "size": 14818145,
-  "sha256": "e513130eed069dd5cec97802ec56f636a87585c115237f95943de22d3e29ffca",
-  "notes": "- Right-click a desktop number on the bar to delete that virtual desktop. Windows moves its open windows to the neighbouring desktop, so nothing is lost, and the last desktop always stays.\n"
+  "size": 14822134,
+  "sha256": "74c3cd9b3122fd84b292c0221ac8690ad339d329e66654910321988fa47ddc64",
+  "notes": "- Recycle Bin button on the left of the bar, next to the desktop numbers. It opens in WinRust's file manager, with restore, delete and empty\n- Deleting a desktop now makes sure the right one is showing before closing it, and takes you back to the desktop you were on\n"
 }
