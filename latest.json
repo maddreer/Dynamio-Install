@@ -1,7 +1,7 @@
 {
-  "build": 36,
+  "build": 37,
   "file": "Dynamio-Setup.exe",
-  "size": 14815724,
-  "sha256": "4eccd41eee78e39bbde833887a6368457d87506dce916d81e28675518604fde4",
-  "notes": "- Pin to dock from the start menu / search: right-click any app in the results and choose \"Pin to dock\" (or \"Open\"). Pinned Store apps now show their real icon on the dock even before they're running.\n- Fixed the start menu snapping shut the instant it was opened by clicking a start button on some PCs.\n- Quieted the dock-icon diagnostic logging.\n"
+  "size": 14815390,
+  "sha256": "5e43f980b9e8f16aa468a4d22abb63f1373734cb8e27301f59322fc8ce22c59d",
+  "notes": "- The start menu now stays open after you pin an app from it, so you can pin several in a row. Right-click an app in the results, choose \"Pin to dock\", and it stays up. (\"Open\" still launches and closes it.)\n"
 }
