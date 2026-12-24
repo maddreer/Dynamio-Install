@@ -1,7 +1,7 @@
 {
-  "build": 38,
+  "build": 39,
   "file": "Dynamio-Setup.exe",
-  "size": 14816431,
-  "sha256": "2137e786ac89a9b579106dec5d7885818ba262f4b77600642a4d357372642624",
-  "notes": "- Added a \"+\" button next to the desktop numbers on the bar. Click it to make a new virtual desktop and jump to it -- a mouse shortcut for Ctrl+Win+D.\n"
+  "size": 14818145,
+  "sha256": "e513130eed069dd5cec97802ec56f636a87585c115237f95943de22d3e29ffca",
+  "notes": "- Right-click a desktop number on the bar to delete that virtual desktop. Windows moves its open windows to the neighbouring desktop, so nothing is lost, and the last desktop always stays.\n"
 }
