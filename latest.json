@@ -1,7 +1,7 @@
 {
-  "build": 34,
+  "build": 35,
   "file": "Dynamio-Setup.exe",
-  "size": 14814493,
-  "sha256": "0fa1f332b6ccf1cd15610d33d795c015885e97b0e69da15492bdd38a5b2a9a8c",
-  "notes": "- Packaged apps like Windows Settings now show their real icon in the dock. The dock reads the app's identity from the running program and uses the same icon the Start menu shows, instead of a blank square\n"
+  "size": 14813688,
+  "sha256": "f93a58390006b67ebf2085d692fffb1dbbe90f9439ebce3438f19047b121f920",
+  "notes": "- Packaged apps like Windows Settings now show their real icon in the dock. The dock now asks for the app's Start-menu icon first and only falls back to the program file's icon, so apps whose icon isn't in their .exe no longer show a blank square\n"
 }
