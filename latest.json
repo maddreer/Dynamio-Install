@@ -1,7 +1,7 @@
 {
-  "build": 40,
+  "build": 41,
   "file": "Dynamio-Setup.exe",
-  "size": 14822134,
-  "sha256": "74c3cd9b3122fd84b292c0221ac8690ad339d329e66654910321988fa47ddc64",
-  "notes": "- Recycle Bin button on the left of the bar, next to the desktop numbers. It opens in WinRust's file manager, with restore, delete and empty\n- Deleting a desktop now makes sure the right one is showing before closing it, and takes you back to the desktop you were on\n"
+  "size": 14824613,
+  "sha256": "9e702586d2a7ea765ec3bd2b19b254bc20394935251650f1781009f0ead0c679",
+  "notes": "- Cameras: the Wyze sign-in is now kept when the window closes, Dynamio stops or the PC restarts. Sign in once more after this update. Wyze can still end a sign-in from its side\n"
 }
