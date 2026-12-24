@@ -1,7 +1,7 @@
 {
-  "build": 35,
+  "build": 36,
   "file": "Dynamio-Setup.exe",
-  "size": 14813688,
-  "sha256": "f93a58390006b67ebf2085d692fffb1dbbe90f9439ebce3438f19047b121f920",
-  "notes": "- Packaged apps like Windows Settings now show their real icon in the dock. The dock now asks for the app's Start-menu icon first and only falls back to the program file's icon, so apps whose icon isn't in their .exe no longer show a blank square\n"
+  "size": 14815724,
+  "sha256": "4eccd41eee78e39bbde833887a6368457d87506dce916d81e28675518604fde4",
+  "notes": "- Pin to dock from the start menu / search: right-click any app in the results and choose \"Pin to dock\" (or \"Open\"). Pinned Store apps now show their real icon on the dock even before they're running.\n- Fixed the start menu snapping shut the instant it was opened by clicking a start button on some PCs.\n- Quieted the dock-icon diagnostic logging.\n"
 }
