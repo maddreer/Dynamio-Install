@@ -1,7 +1,7 @@
 {
-  "build": 44,
+  "build": 45,
   "file": "Dynamio-Setup.exe",
-  "size": 15051319,
-  "sha256": "de0fc9061f63e5fc989bdf104166501087ee9c91de3f53e55c5e390c59aba557",
-  "notes": "- Send reports for help: on the Updates page, a PC can send its logs to the private Dynamio-Reports repository, by the button, when asked, and after a crash. Off until you give that PC a key\n- The Updates page scrolls\n"
+  "size": 15048596,
+  "sha256": "d24f712293b8755a8de2116987fec0f4673e1eb547262992a9d37ee6a7b7c3ad",
+  "notes": "- Customize: the pagan holidays switch and the others under Holidays show even while the decorations are off, and turn them on\n- Dock: more apps pinned from the start menu are recognized while running (SteelSeries GG, Logitech G HUB, CurseForge)\n"
 }
