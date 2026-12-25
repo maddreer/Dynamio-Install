@@ -1,7 +1,7 @@
 {
-  "build": 48,
+  "build": 49,
   "file": "Dynamio-Setup.exe",
-  "size": 15064989,
-  "sha256": "4372418ca0253faeaf690da9bb43cb0554372e105e753248d066454776ca6099",
-  "notes": "- Fixed: a black box behind the holiday lights between the islands\n- Those lights are now part of the bar itself, so they can't jump or lag behind it\n"
+  "size": 15065073,
+  "sha256": "46aa0625bf40c964ef5a40cfc029c2ffa98766422bbfc8289ba7306686f9b109",
+  "notes": "- Task manager: a Compute graph on the GPU page\n- Task manager: the small GPU graph on the left shows all GPU work, not just 3D\n"
 }
