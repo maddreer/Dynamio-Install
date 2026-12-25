@@ -1,7 +1,7 @@
 {
-  "build": 41,
+  "build": 42,
   "file": "Dynamio-Setup.exe",
-  "size": 14824613,
-  "sha256": "9e702586d2a7ea765ec3bd2b19b254bc20394935251650f1781009f0ead0c679",
-  "notes": "- Cameras: the Wyze sign-in is now kept when the window closes, Dynamio stops or the PC restarts. Sign in once more after this update. Wyze can still end a sign-in from its side\n"
+  "size": 14902887,
+  "sha256": "322397d18b450d87c4d43de735f5542c1a425438ae217c714ec0cb49b1b1cb18",
+  "notes": "- Holiday decorations: lights under the bar, little figures by the dock and big ones on the wallpaper, up by themselves for each holiday\n- Turn them on or off, or pick a holiday, on the Customize page. Lights, little guys and big ones each have their own switch\n"
 }
