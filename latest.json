@@ -1,7 +1,7 @@
 {
-  "build": 49,
+  "build": 50,
   "file": "Dynamio-Setup.exe",
-  "size": 15065073,
-  "sha256": "46aa0625bf40c964ef5a40cfc029c2ffa98766422bbfc8289ba7306686f9b109",
-  "notes": "- Task manager: a Compute graph on the GPU page\n- Task manager: the small GPU graph on the left shows all GPU work, not just 3D\n"
+  "size": 15070468,
+  "sha256": "c75843f03dd5e1d45926e9f32308f1cd59d8aa40f4e3eef17e33fb49667d275e",
+  "notes": "- Background app icons in the bar: right-click now works with older-style apps too\n- If an app shows no menu of its own, Dynamio shows one with Open and Close app (Shift + right-click opens it for any app)\n- Apps whose icon can't be read show their program's icon instead of being left out\n"
 }
