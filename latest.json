@@ -1,7 +1,7 @@
 {
-  "build": 42,
+  "build": 43,
   "file": "Dynamio-Setup.exe",
-  "size": 14902887,
-  "sha256": "322397d18b450d87c4d43de735f5542c1a425438ae217c714ec0cb49b1b1cb18",
-  "notes": "- Holiday decorations: lights under the bar, little figures by the dock and big ones on the wallpaper, up by themselves for each holiday\n- Turn them on or off, or pick a holiday, on the Customize page. Lights, little guys and big ones each have their own switch\n"
+  "size": 15008225,
+  "sha256": "7854b9de7dcda1dc3a931ede6867f73927fa7290648d35bc77379b2cdc263ecf",
+  "notes": "- Auto-hide: the Windows taskbar no longer pops up at the bottom, and the top bar hides properly with a monitor above it\n- File explorer: JPG, PNG and WebP previews show even when Windows has thumbnails off; Photos opens WebP without an add-on\n- Dock: apps pinned from the start menu (like Brave) focus and minimize on click instead of opening again\n- Pagan holidays: Yule, Samhain and the rest, with their own switch on the Customize page\n- \"Save a problem report\" on the Updates page puts the logs in one file on the desktop\n"
 }
