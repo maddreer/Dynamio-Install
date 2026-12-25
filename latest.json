@@ -1,7 +1,7 @@
 {
-  "build": 45,
+  "build": 46,
   "file": "Dynamio-Setup.exe",
-  "size": 15048596,
-  "sha256": "d24f712293b8755a8de2116987fec0f4673e1eb547262992a9d37ee6a7b7c3ad",
-  "notes": "- Customize: the pagan holidays switch and the others under Holidays show even while the decorations are off, and turn them on\n- Dock: more apps pinned from the start menu are recognized while running (SteelSeries GG, Logitech G HUB, CurseForge)\n"
+  "size": 15053424,
+  "sha256": "375797fad14da003c00e997c77bccd392464c2615c650af440c08c980243bb12",
+  "notes": "- Holiday lights hang between the islands, pinned to their sides, when the bar is set to islands\n- With auto-hide on, the lights slide in and out with the top bar, and the little guys with the dock\n"
 }
