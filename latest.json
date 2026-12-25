@@ -1,7 +1,7 @@
 {
-  "build": 46,
+  "build": 47,
   "file": "Dynamio-Setup.exe",
-  "size": 15053424,
-  "sha256": "375797fad14da003c00e997c77bccd392464c2615c650af440c08c980243bb12",
-  "notes": "- Holiday lights hang between the islands, pinned to their sides, when the bar is set to islands\n- With auto-hide on, the lights slide in and out with the top bar, and the little guys with the dock\n"
+  "size": 15054387,
+  "sha256": "a1f31d2c535d6f721c1aef06a0fe2480d150cbac04911f216c0f31e56eeadcb0",
+  "notes": "- Fixed: holiday lights jumped to the middle of the screen after opening something from the Rust Explorer\n"
 }
