@@ -1,7 +1,7 @@
 {
-  "build": 43,
+  "build": 44,
   "file": "Dynamio-Setup.exe",
-  "size": 15008225,
-  "sha256": "7854b9de7dcda1dc3a931ede6867f73927fa7290648d35bc77379b2cdc263ecf",
-  "notes": "- Auto-hide: the Windows taskbar no longer pops up at the bottom, and the top bar hides properly with a monitor above it\n- File explorer: JPG, PNG and WebP previews show even when Windows has thumbnails off; Photos opens WebP without an add-on\n- Dock: apps pinned from the start menu (like Brave) focus and minimize on click instead of opening again\n- Pagan holidays: Yule, Samhain and the rest, with their own switch on the Customize page\n- \"Save a problem report\" on the Updates page puts the logs in one file on the desktop\n"
+  "size": 15051319,
+  "sha256": "de0fc9061f63e5fc989bdf104166501087ee9c91de3f53e55c5e390c59aba557",
+  "notes": "- Send reports for help: on the Updates page, a PC can send its logs to the private Dynamio-Reports repository, by the button, when asked, and after a crash. Off until you give that PC a key\n- The Updates page scrolls\n"
 }
