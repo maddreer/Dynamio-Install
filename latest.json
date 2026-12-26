@@ -1,7 +1,7 @@
 {
-  "build": 54,
+  "build": 55,
   "file": "Dynamio-Setup.exe",
-  "size": 15767302,
-  "sha256": "e63fbf86a02a10f26c5127462e2e5073c1ca93a9dced69bd8bdb65af6fac25c9",
-  "notes": "- Storm warnings: if Windows can't connect securely to the National Weather Service, Dynamio now tries other ways\n- The weather page now says when storm warnings can't be reached\n- After a failed update check, Dynamio looks again in 10 minutes instead of 6 hours\n- Problem reports now include the graphics card and what slows the start menu down\n"
+  "size": 15784105,
+  "sha256": "85adf5823ab981a2c847745eb4e7fa1d90878a5781b4316ac9c81694c691565d",
+  "notes": "- Storm warnings now have a second official source, NOAA's map server, for when the main National Weather Service address is blocked\n- A block page or a broken answer no longer counts as \"no warnings\"\n"
 }
