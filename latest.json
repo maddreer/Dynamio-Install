@@ -1,7 +1,7 @@
 {
-  "build": 55,
+  "build": 56,
   "file": "Dynamio-Setup.exe",
-  "size": 15784105,
-  "sha256": "85adf5823ab981a2c847745eb4e7fa1d90878a5781b4316ac9c81694c691565d",
-  "notes": "- Storm warnings now have a second official source, NOAA's map server, for when the main National Weather Service address is blocked\n- A block page or a broken answer no longer counts as \"no warnings\"\n"
+  "size": 15786716,
+  "sha256": "829fd25102e801ed10f5c950806688105d6294001e5a75c386befed3fe65d348",
+  "notes": "- Discord: when it comes back after being minimized for a while, Dynamio makes it draw again so it shouldn't stay black\n- Minimize animation: always lets go of the window it animated, even if the animation fails\n"
 }
