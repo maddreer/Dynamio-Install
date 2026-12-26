@@ -1,7 +1,7 @@
 {
-  "build": 59,
+  "build": 60,
   "file": "Dynamio-Setup.exe",
-  "size": 15796902,
-  "sha256": "cae885242c6e25f92a875f1585d4dd854e67b206c41792d7ff68ec0bb920b636",
-  "notes": "**The Windows key works in games**\n\n- Tapping the Windows key in a full-screen game now opens the start menu on top of the game, with the bar and dock, and frees the mouse. Before, Dynamio ignored the key there.\n- Tapping it again, or pressing Esc, closes the menu and puts you back in the game. A game that minimizes itself is brought back up.\n- If you hit the key by accident while playing, you can turn this off: Tools page, \"Windows key works in games\".\n"
+  "size": 15812919,
+  "sha256": "3e59580b3db187540e89aedae610e4fdc5c339f35e067a46205a93aedcf34123",
+  "notes": "**Apps missing from the tray**\n\n- Dynamio now looks for running apps that have a tray icon in Windows but not here, and asks them for it again.\n- An app that can't answer, such as one running as administrator, still gets its icon in the tray. Click opens the app, right-click shows Open and Close app.\n- Windows' own hidden taskbar can no longer grab an icon first when an app starts.\n- Problem reports now include the list of tray apps.\n"
 }
