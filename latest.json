@@ -1,7 +1,7 @@
 {
-  "build": 50,
+  "build": 51,
   "file": "Dynamio-Setup.exe",
-  "size": 15070468,
-  "sha256": "c75843f03dd5e1d45926e9f32308f1cd59d8aa40f4e3eef17e33fb49667d275e",
-  "notes": "- Background app icons in the bar: right-click now works with older-style apps too\n- If an app shows no menu of its own, Dynamio shows one with Open and Close app (Shift + right-click opens it for any app)\n- Apps whose icon can't be read show their program's icon instead of being left out\n"
+  "size": 15071983,
+  "sha256": "4e5f77fe7bc9b7b9ea6ea9e3a68a3205e774da2871ac25eca035b970843b3a6e",
+  "notes": "- Safety fix: a booby-trapped .7z could write files outside the folder it was extracted to\n- Two files with the same name in a .7z no longer overwrite each other\n"
 }
