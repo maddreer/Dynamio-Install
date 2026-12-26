@@ -1,7 +1,7 @@
 {
-  "build": 60,
+  "build": 61,
   "file": "Dynamio-Setup.exe",
-  "size": 15812919,
-  "sha256": "3e59580b3db187540e89aedae610e4fdc5c339f35e067a46205a93aedcf34123",
-  "notes": "**Apps missing from the tray**\n\n- Dynamio now looks for running apps that have a tray icon in Windows but not here, and asks them for it again.\n- An app that can't answer, such as one running as administrator, still gets its icon in the tray. Click opens the app, right-click shows Open and Close app.\n- Windows' own hidden taskbar can no longer grab an icon first when an app starts.\n- Problem reports now include the list of tray apps.\n"
+  "size": 15808197,
+  "sha256": "c37f767dd8f191fb3aef1ee9276668ab5b872c725d6291e62e24d9e3039321b0",
+  "notes": "**Proton VPN and other missing tray apps**\n\n- Fixed: apps like Proton VPN showed up in the tray for a moment at most and then vanished. They stay now.\n- The same icon is no longer listed twice, and the leftover NVIDIA one is gone.\n- Windows Security and sound icons open their pages when clicked.\n\n**Also fixed**\n\n- The radar shows what it has after a few seconds instead of waiting for a slow server.\n- Typing %appdata% and similar in the start menu opens the folder.\n- Two Discord redraws can no longer get in each other's way.\n"
 }
