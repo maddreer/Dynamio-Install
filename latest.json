@@ -1,7 +1,7 @@
 {
-  "build": 57,
+  "build": 58,
   "file": "Dynamio-Setup.exe",
-  "size": 15787610,
-  "sha256": "e817cb68f9192a98bdc291a82f7173ec0204aedc5f4f1d1691f44a34560ce3d0",
-  "notes": "- Discord black screen: Dynamio no longer moves a maximized window below the bar while it is still coming back, only once it stands still\n- Discord is also made to draw again when it comes back from the tray or from behind a game, and the log says what happened\n"
+  "size": 15796692,
+  "sha256": "06eb9f25874abda28791e271203361aec6fde5c3a834d7966693eda81d206f47",
+  "notes": "- Radar: the current picture shows first and the last 50 minutes follow, instead of waiting for everything\n- Radar: changing the zoom shows a picture right away, and the map underneath is kept instead of downloaded each time\n- Radar: missing pieces are fetched again, and marked with stripes so they don't look like clear weather\n"
 }
