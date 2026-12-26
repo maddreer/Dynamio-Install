@@ -1,7 +1,7 @@
 {
-  "build": 56,
+  "build": 57,
   "file": "Dynamio-Setup.exe",
-  "size": 15786716,
-  "sha256": "829fd25102e801ed10f5c950806688105d6294001e5a75c386befed3fe65d348",
-  "notes": "- Discord: when it comes back after being minimized for a while, Dynamio makes it draw again so it shouldn't stay black\n- Minimize animation: always lets go of the window it animated, even if the animation fails\n"
+  "size": 15787610,
+  "sha256": "e817cb68f9192a98bdc291a82f7173ec0204aedc5f4f1d1691f44a34560ce3d0",
+  "notes": "- Discord black screen: Dynamio no longer moves a maximized window below the bar while it is still coming back, only once it stands still\n- Discord is also made to draw again when it comes back from the tray or from behind a game, and the log says what happened\n"
 }
