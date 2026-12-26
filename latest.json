@@ -1,7 +1,7 @@
 {
-  "build": 53,
+  "build": 54,
   "file": "Dynamio-Setup.exe",
-  "size": 15765080,
-  "sha256": "6a6558aecaf6cca914f8b614870794b65fefff6fafc66cd3a696c3b9dfc550cc",
-  "notes": "- 7z and tar files (tar.gz, tgz, tar.bz2, tar.xz, tar.zst) now open like folders, the same as ZIP\n- Right-click an ISO and pick \"Open as a folder\" to look inside without mounting it\n- Damaged and password-protected archives now say what is wrong\n- The clock follows Windows' 12 or 24 hour setting. You can also fix it to one on the Settings page\n"
+  "size": 15767302,
+  "sha256": "e63fbf86a02a10f26c5127462e2e5073c1ca93a9dced69bd8bdb65af6fac25c9",
+  "notes": "- Storm warnings: if Windows can't connect securely to the National Weather Service, Dynamio now tries other ways\n- The weather page now says when storm warnings can't be reached\n- After a failed update check, Dynamio looks again in 10 minutes instead of 6 hours\n- Problem reports now include the graphics card and what slows the start menu down\n"
 }
