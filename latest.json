@@ -1,7 +1,7 @@
 {
-  "build": 52,
+  "build": 53,
   "file": "Dynamio-Setup.exe",
-  "size": 15668213,
-  "sha256": "cd3d5ed9d8043f4ea2828ed1a22ce76902ed2712fd0440d74d52b2083c42b845",
-  "notes": "- WinRust's programs updated to version 0.8.9\n- File manager: folders load in the background, so the window doesn't freeze on slow ones\n- File manager: Ctrl+Shift+T brings back a closed tab, and there is a Recent files entry in the sidebar\n"
+  "size": 15765080,
+  "sha256": "6a6558aecaf6cca914f8b614870794b65fefff6fafc66cd3a696c3b9dfc550cc",
+  "notes": "- 7z and tar files (tar.gz, tgz, tar.bz2, tar.xz, tar.zst) now open like folders, the same as ZIP\n- Right-click an ISO and pick \"Open as a folder\" to look inside without mounting it\n- Damaged and password-protected archives now say what is wrong\n- The clock follows Windows' 12 or 24 hour setting. You can also fix it to one on the Settings page\n"
 }
