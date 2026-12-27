@@ -1,7 +1,7 @@
 {
-  "build": 74,
+  "build": 75,
   "file": "Dynamio-Setup.exe",
-  "size": 20162207,
-  "sha256": "7c37ad53b8bf1d9f564ba40cc1670f9fbe7a7ddf7034b21b34bc86b5d1e1e7ed",
-  "notes": "Frame fixed on PCs with a monitor above or to the left of the main one\n- Fluid and Flair: the frame around the screen was missing, so the dock floated too high and the calendar panel hung too low. The frame is back, and both sit against it again.\n- Should drawing the frame ever fail, it starts again by itself.\n- Start menus and panels get a new frame at every step of their motion, not at every second one.\n"
+  "size": 20186285,
+  "sha256": "8a233206624fc93bf6e3fd7288b7e02d69e219eed702e28c6922f32c0713b7af",
+  "notes": "Type right away in the start menu\n- Fluid and Flair: after opening the start menu, typing and Escape did nothing until you clicked the search box. The keyboard now works at once. Bloom had the same now and then.\n- From build 74: the frame around the screen is back on PCs with a monitor above or to the left of the main one, so the dock and the calendar panel sit against it again.\n"
 }
