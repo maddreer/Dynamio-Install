@@ -1,7 +1,7 @@
 {
-  "build": 70,
+  "build": 71,
   "file": "Dynamio-Setup.exe",
-  "size": 19019177,
-  "sha256": "adccc9173e872abac6ac65d9493f66706ffe56f3332edd6c15a69dac78808756",
-  "notes": "Sound and speed\n- The sound bars on the desktop, the Music bars widget and everything that falls (snow, rain, petals, feathers) are drawn on a thread of their own now, straight from the sound. Nothing else can hold them up\n- Windows no longer wait for the monitor one after the other, so lyrics, animations and panels keep up\n- Changing a setting asks Windows for less, so it is quicker\n- Lyrics still late? Customize, Style: show them up to 1.5 seconds earlier\n\nFluid\n- The frame no longer lies over the side bar after a style change, and the strip the old bar kept free at the top is given back\n- The dock has room for all its icons when you point at them\n- Performance shows the processor's temperature if Core Temp or HWiNFO (with shared memory on) runs, and its speed otherwise\n\nStyles\n- Each style keeps widgets of its own: switching puts the others away\n- Wallpaper Engine and Windows' own screens no longer count as a full-screen game, which hid the bar\n"
+  "size": 19466397,
+  "sha256": "13157d6171b0f84842d305f208bacfb70bae7f60c50e757631e36ff67ef90912",
+  "notes": "A new style: Bloom (Customize, Style)\n- Made for Dynamio itself, out of the best of Wave, Cards and Fluid\n- Three islands of milky glass at the top. The middle one shows the song and opens up into the player with live lyrics; calendar, weather, PC stats, sound and controls open out of the same spot\n- The dock swells like a drop under the app you use or point at, and the start menu is the dock growing upwards: all your apps, search, quick switches, volume and power in one place\n- A giant clock, weather, calendar and PC stats on the desktop, and sound bars in three colors along the bottom\n- The volume of every app in one panel\n- WinRust windows match, with flowers for buttons\n- Every part can be turned off, and its bar can be used with any other style\n\nStyles\n- The big clock, the lyrics and the cards keep a place of their own in each style\n"
 }
