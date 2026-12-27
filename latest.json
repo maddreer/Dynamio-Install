@@ -1,7 +1,7 @@
 {
-  "build": 66,
+  "build": 67,
   "file": "Dynamio-Setup.exe",
-  "size": 17131914,
-  "sha256": "1c3bf32fd0d12b5d959521b6cfe13a84848c89e999f452af3d6ef500ee6c975a",
-  "notes": "**Glass that really looks through, and fixes from your report**\n\n- **Glass now draws on NVIDIA cards.** The card had refused the glass code, so the start menu and pop-ups fell back to a plain look. It is rewritten in three versions and picks the one your card takes.\n- **WinRust windows show what is really behind them.** In the file manager, Settings and Task Manager the middle uses Windows' own live glass, like in Classic, so things move behind it. The edges bend it. Notepad, Calculator and Photos use a picture of what is behind, renewed when something changes.\n- **New switch:** \"See what is behind WinRust windows\", with the styles and on the editor's Look page. Off: only your wallpaper.\n- **Column names in the file manager no longer flash** (Name, Date modified, Type, Size), and scrolling is cleaner.\n- **The Wave dock fits the theme:** bent glass, icons in your theme's colors, and the hover zoom and hop are back.\n"
+  "size": 17139471,
+  "sha256": "9df071555546f88c242b8fdf14fb6ba2639ff4e2f9c5462dbe6f863026333001",
+  "notes": "**The wave moves again, and the weather map is back**\n\n- **Bottom visualizer:** it stood still because Dynamio took another program's invisible window for something covering the desktop. Only real app windows count now.\n- **Weather map:** a Map button next to the wind stats opens the radar. The Wave weather pop-up had no way to it.\n- **Weather alerts sit next to the temperature** on the top bar: red for warnings, amber for watches and advisories. Click one to read it.\n- **\"No storm warnings, checked at...\"** now shows in the weather pop-up and on the weather page, so quiet weather can't be mistaken for a broken check.\n"
 }
