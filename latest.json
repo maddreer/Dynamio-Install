@@ -1,7 +1,7 @@
 {
-  "build": 62,
+  "build": 63,
   "file": "Dynamio-Setup.exe",
-  "size": 15913477,
-  "sha256": "8b41869f10b58d5b25dd54d405cf6cf13445ae22307726f397f26e375fe109a6",
-  "notes": "**New: styles**\n\n- Customize has a Style picker at the top. Classic is Dynamio as you have it. **Wave** is the first new style, with its look after the inir-niri desktop by Elvislrd.\n- Wave has a see-through bar with a sound wave along its top edge, round gauges, a sound wave along the bottom of the desktop, a big date, and a music card with buttons. Drag the date and the card where you like.\n- WinRust's windows match: the wallpaper's tint, a lit edge, and more glass in the file manager.\n- Every part has its own switch, and Classic brings back exactly what you had.\n- The waves rest while a window covers the desktop and while you play.\n\nThis is the first part of Wave. Lyrics, the pop-up panels and bending glass come next.\n"
+  "size": 16279174,
+  "sha256": "4746ef1d3bfa01e93a96249b3122979335cf4aa65e95ce0d007c33cc2aa43cc2",
+  "notes": "## Build 63: the Wave style is finished\n\nPick it under Customize Dynamio, Style, Wave. Every part has its own switch there.\n\n- **Lyrics on the desktop.** The words pop in one after another as they are sung. They are looked up at lrclib.net, which gets the song's title and artist. Only while the song plays, and only when that site knows it.\n- **Pop-ups under the bar.** The clock opens a calendar with the weather and the moon. The gauges open one with graphs and drives. The music opens a round player with the covers of the last songs going around it, and a large player with all the lyrics. Quick settings got one too. \"More\" goes to the full pages.\n- **Glass that bends** what is behind the pop-ups and the start menu.\n- **Edit desktop.** Move the widgets, pull their corner for the size, hide them, and keep up to three layouts.\n\nClassic is as it was.\n"
 }
