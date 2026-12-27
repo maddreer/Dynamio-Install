@@ -1,7 +1,7 @@
 {
-  "build": 63,
+  "build": 64,
   "file": "Dynamio-Setup.exe",
-  "size": 16279174,
-  "sha256": "4746ef1d3bfa01e93a96249b3122979335cf4aa65e95ce0d007c33cc2aa43cc2",
-  "notes": "## Build 63: the Wave style is finished\n\nPick it under Customize Dynamio, Style, Wave. Every part has its own switch there.\n\n- **Lyrics on the desktop.** The words pop in one after another as they are sung. They are looked up at lrclib.net, which gets the song's title and artist. Only while the song plays, and only when that site knows it.\n- **Pop-ups under the bar.** The clock opens a calendar with the weather and the moon. The gauges open one with graphs and drives. The music opens a round player with the covers of the last songs going around it, and a large player with all the lyrics. Quick settings got one too. \"More\" goes to the full pages.\n- **Glass that bends** what is behind the pop-ups and the start menu.\n- **Edit desktop.** Move the widgets, pull their corner for the size, hide them, and keep up to three layouts.\n\nClassic is as it was.\n"
+  "size": 16803075,
+  "sha256": "a76ae48f7e3f1f5e09e9abcb7cbc93d3a03ef229fda63277f7643add1ea2f1d8",
+  "notes": "**Wave, much closer to the original**\n\n- **New glass.** The start menu and pop-ups are now real clear glass, drawn by your graphics card. What is behind them bends at the edges, with a little colour split. Pick Clear, Liquid, Soft, Frosted or Drop in Customize.\n- **WinRust windows have it too:** file manager, Task Manager, Settings, Photos, Notepad and Calculator, search and disk usage. They show your wallpaper through bent glass, also with Wallpaper Engine.\n- **Start menu:** search pill on top that grows with its results, the dashboard below, and the original's opening motion.\n- **Bottom dock:** no bar behind it anymore, one-colour icons, the original's sizes, dots and movement.\n- **Pop-ups rebuilt after the original:** clock, weather, performance, both music players and the control panel.\n\nClassic looks the same as before.\n"
 }
