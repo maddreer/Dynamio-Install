@@ -1,7 +1,7 @@
 {
-  "build": 68,
+  "build": 69,
   "file": "Dynamio-Setup.exe",
-  "size": 18336415,
-  "sha256": "1941bee9b059f82b620d6e5d0c36d56d18e3f817c780526e695616db931910fe",
-  "notes": "New style: Cards (after end4pC). Customize, Style, Cards.\n\n- Bar that hugs the screen, with the song in the middle and a sound wave on both sides\n- Thin black frame with round corners around each screen\n- Dock with the song and a pin in it\n- Pop-ups for clock (calendar, world clocks, focus timer), weather (with radar map), gauges, music with lyrics, and controls\n- Search that unrolls under the bar\n- Cards on the desktop: clock, music with lyrics, weather, calendar, gauges\n- WinRust windows get the same colors, rounder corners and lettering\n- Every part has its own switch; bending glass is off unless you turn it on\n\nClassic and Wave stay as they were.\n"
+  "size": 18979505,
+  "sha256": "28640c5254dd9308b2f46d6c2189855bc7d17cb3fdf24d1fb44d06e052ef4e61",
+  "notes": "New style: Fluid (after caelestia-dots/shell). Customize, Style, Fluid.\n\n- Bar down the left side, and a soft round frame around each screen in the same color\n- Panels melt out of the frame when you push the mouse against an edge: dashboard at the top (calendar, music with lyrics, performance, weather), volume and brightness at the right, tools at the bottom right, notifications at the top right\n- Volume, network, Bluetooth and the window in front open beside the bar\n- Search rises out of the bottom; \">\" lists commands, \">wallpaper\" shows your wallpapers\n- Dock grows out of the bottom of the frame\n- Big clock, lyrics and sound wave on the desktop\n- WinRust windows get the same colors, rounder corners and lettering\n- Every part has its own switch\n\nEvery bar is now in the bar picker: Floating, Islands, Edge, Wave, Cards and Side. Any of them goes with any style, and picking a style brings its own bar back.\n\nAlso: the frame of Cards now follows when your colors change. Classic, Wave and Cards otherwise stay as they were.\n\nFixed: with music playing, the sound bars along the bottom, the music widgets and the falling snow could lag or stop. They now keep going, and find the sound again when it moves to another device.\n"
 }
