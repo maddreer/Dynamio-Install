@@ -1,7 +1,7 @@
 {
-  "build": 73,
+  "build": 74,
   "file": "Dynamio-Setup.exe",
-  "size": 20126755,
-  "sha256": "4f7cc01748ddb6a660c5d92ac6cf50043ace0dad7abc9a027c698181aa206d70",
-  "notes": "Smoother animations, and new start menus for Flair and Fluid\n- Animations in Fluid, Flair and Bloom start right away. Before, every bar, dock and hidden window was redrawn hundreds of times a second while music played. Now only what changes is drawn.\n- Flair and Fluid each have a start menu of their own. It grows up out of the dock, and the dock stays in front of it.\n- Flair: a banner with the clock and weather, your picture, a music box, switches, volume and an app grid.\n- Fluid: cards for the time, weather and music, apps on soft shapes, big switches and a thick volume bar. Type > for commands and wallpapers.\n- Bloom: its start menu opens lighter.\n- The glass picture is taken after the motion has ended, so it no longer holds up the opening.\n- Lyrics: they keep time when a player still tells the place of the last song, the old line goes away on a new song, the widget no longer flickers between songs, and songs with several artists are found more often.\n"
+  "size": 20162207,
+  "sha256": "7c37ad53b8bf1d9f564ba40cc1670f9fbe7a7ddf7034b21b34bc86b5d1e1e7ed",
+  "notes": "Frame fixed on PCs with a monitor above or to the left of the main one\n- Fluid and Flair: the frame around the screen was missing, so the dock floated too high and the calendar panel hung too low. The frame is back, and both sit against it again.\n- Should drawing the frame ever fail, it starts again by itself.\n- Start menus and panels get a new frame at every step of their motion, not at every second one.\n"
 }
