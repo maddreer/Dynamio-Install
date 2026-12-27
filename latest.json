@@ -1,7 +1,7 @@
 {
-  "build": 75,
+  "build": 76,
   "file": "Dynamio-Setup.exe",
-  "size": 20186285,
-  "sha256": "8a233206624fc93bf6e3fd7288b7e02d69e219eed702e28c6922f32c0713b7af",
-  "notes": "Type right away in the start menu\n- Fluid and Flair: after opening the start menu, typing and Escape did nothing until you clicked the search box. The keyboard now works at once. Bloom had the same now and then.\n- From build 74: the frame around the screen is back on PCs with a monitor above or to the left of the main one, so the dock and the calendar panel sit against it again.\n"
+  "size": 20196381,
+  "sha256": "c3328bcb33c1588aec3f7f47e017b4d9dc0905ee040a241834a628b798b6345d",
+  "notes": "Bars and start menu keep their full size\n- Fluid: the side bar reaches the bottom of the screen again. Windows made it shorter when the frame reserved its space; now it is put back at once.\n- The start menu no longer hangs above the dock the first time it opens after a start.\n- Changing the style holds things up less: reserving space on the other monitors now happens in the background.\n"
 }
