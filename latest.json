@@ -1,7 +1,7 @@
 {
-  "build": 64,
+  "build": 65,
   "file": "Dynamio-Setup.exe",
-  "size": 16803075,
-  "sha256": "a76ae48f7e3f1f5e09e9abcb7cbc93d3a03ef229fda63277f7643add1ea2f1d8",
-  "notes": "**Wave, much closer to the original**\n\n- **New glass.** The start menu and pop-ups are now real clear glass, drawn by your graphics card. What is behind them bends at the edges, with a little colour split. Pick Clear, Liquid, Soft, Frosted or Drop in Customize.\n- **WinRust windows have it too:** file manager, Task Manager, Settings, Photos, Notepad and Calculator, search and disk usage. They show your wallpaper through bent glass, also with Wallpaper Engine.\n- **Start menu:** search pill on top that grows with its results, the dashboard below, and the original's opening motion.\n- **Bottom dock:** no bar behind it anymore, one-colour icons, the original's sizes, dots and movement.\n- **Pop-ups rebuilt after the original:** clock, weather, performance, both music players and the control panel.\n\nClassic looks the same as before.\n"
+  "size": 17096388,
+  "sha256": "5345506d7360f05eade391d7192e6c73ce2e9d62c83cac9b098862bc18adb2e0",
+  "notes": "**The desktop editor and a real widget gallery**\n\n- **New editor, after the original:** your desktop steps back into a card, wallpapers in a row on top, everything else in a panel at the side. Undo, redo, Cancel and Done. Nothing changes on the real desktop before Done.\n- **Widgets are easy to get out now.** Press **Win + Alt + E**, right-click the empty desktop and pick Widgets, right-click any widget, or type \"widgets\" in the start menu. Then click one, or drag it onto the desktop.\n- **13 new widgets:** weather, profile, performance, palette, bongo cat, quote of the day, Japanese type, music bars, calendar, falling petals, snow, rain and feathers.\n- **They work in Classic too.**\n- **Save your desktops** with names, up to 12, and switch between them.\n- Try a wallpaper on before you keep it.\n"
 }
