@@ -1,7 +1,7 @@
 {
   "build": 72,
   "file": "Dynamio-Setup.exe",
-  "size": 20064633,
-  "sha256": "ab3c9fe642f9947ea6425838e299e213ac1d595fed9868035f3a0612c75d6fad",
-  "notes": "**New style: Flair**, after Minflair. Pick it in Customize Dynamio.\n\n- Three layouts: notches out of a frame around the screen, three pills, or one shelf. Each bar also goes with any other style.\n- The star opens the dashboard: your picture, the weather, gauges for the PC, and how long you were at this PC each day (kept on this PC only). Type your GitHub name in Customize to see your GitHub squares instead.\n- Control center, notifications, sound for each app, calendar, weather, power, and a player with shuffle and repeat. They grow out of the edges, the notch or the pills.\n- The volume shows in the bar for a moment when it changes.\n- Start menu, dock, desktop clock and WinRust windows in the same look.\n- The bar picker has two rows now: ten bars.\n"
+  "size": 20058850,
+  "sha256": "db5bcdb74a8744b87c2f19fd7949575138a4637efa33735245a1b53f1ffe513d",
+  "notes": "A new style: Flair, after Minflair (Customize, Style)\n- Three layouts: notches out of a frame around the screen, three pills, or one shelf. Each bar also goes with any other style.\n- The star opens the dashboard: your picture, the weather, gauges for the PC, and how long you were at this PC each day (kept on this PC only). Type your GitHub name in Customize to see your GitHub squares instead.\n- Control center, notifications, sound for each app, calendar, weather, power, and a player with shuffle and repeat. They grow out of the edges, the notch or the pills.\n- The volume shows in the bar for a moment when it changes.\n- Start menu, dock, desktop clock and WinRust windows in the same look.\n- The bar picker has two rows now: ten bars.\n"
 }
