@@ -1,7 +1,7 @@
 {
-  "build": 67,
+  "build": 68,
   "file": "Dynamio-Setup.exe",
-  "size": 17139471,
-  "sha256": "9df071555546f88c242b8fdf14fb6ba2639ff4e2f9c5462dbe6f863026333001",
-  "notes": "**The wave moves again, and the weather map is back**\n\n- **Bottom visualizer:** it stood still because Dynamio took another program's invisible window for something covering the desktop. Only real app windows count now.\n- **Weather map:** a Map button next to the wind stats opens the radar. The Wave weather pop-up had no way to it.\n- **Weather alerts sit next to the temperature** on the top bar: red for warnings, amber for watches and advisories. Click one to read it.\n- **\"No storm warnings, checked at...\"** now shows in the weather pop-up and on the weather page, so quiet weather can't be mistaken for a broken check.\n"
+  "size": 18336415,
+  "sha256": "1941bee9b059f82b620d6e5d0c36d56d18e3f817c780526e695616db931910fe",
+  "notes": "New style: Cards (after end4pC). Customize, Style, Cards.\n\n- Bar that hugs the screen, with the song in the middle and a sound wave on both sides\n- Thin black frame with round corners around each screen\n- Dock with the song and a pin in it\n- Pop-ups for clock (calendar, world clocks, focus timer), weather (with radar map), gauges, music with lyrics, and controls\n- Search that unrolls under the bar\n- Cards on the desktop: clock, music with lyrics, weather, calendar, gauges\n- WinRust windows get the same colors, rounder corners and lettering\n- Every part has its own switch; bending glass is off unless you turn it on\n\nClassic and Wave stay as they were.\n"
 }
