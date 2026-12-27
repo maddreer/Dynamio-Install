@@ -1,7 +1,7 @@
 {
-  "build": 65,
+  "build": 66,
   "file": "Dynamio-Setup.exe",
-  "size": 17096388,
-  "sha256": "5345506d7360f05eade391d7192e6c73ce2e9d62c83cac9b098862bc18adb2e0",
-  "notes": "**The desktop editor and a real widget gallery**\n\n- **New editor, after the original:** your desktop steps back into a card, wallpapers in a row on top, everything else in a panel at the side. Undo, redo, Cancel and Done. Nothing changes on the real desktop before Done.\n- **Widgets are easy to get out now.** Press **Win + Alt + E**, right-click the empty desktop and pick Widgets, right-click any widget, or type \"widgets\" in the start menu. Then click one, or drag it onto the desktop.\n- **13 new widgets:** weather, profile, performance, palette, bongo cat, quote of the day, Japanese type, music bars, calendar, falling petals, snow, rain and feathers.\n- **They work in Classic too.**\n- **Save your desktops** with names, up to 12, and switch between them.\n- Try a wallpaper on before you keep it.\n"
+  "size": 17131914,
+  "sha256": "1c3bf32fd0d12b5d959521b6cfe13a84848c89e999f452af3d6ef500ee6c975a",
+  "notes": "**Glass that really looks through, and fixes from your report**\n\n- **Glass now draws on NVIDIA cards.** The card had refused the glass code, so the start menu and pop-ups fell back to a plain look. It is rewritten in three versions and picks the one your card takes.\n- **WinRust windows show what is really behind them.** In the file manager, Settings and Task Manager the middle uses Windows' own live glass, like in Classic, so things move behind it. The edges bend it. Notepad, Calculator and Photos use a picture of what is behind, renewed when something changes.\n- **New switch:** \"See what is behind WinRust windows\", with the styles and on the editor's Look page. Off: only your wallpaper.\n- **Column names in the file manager no longer flash** (Name, Date modified, Type, Size), and scrolling is cleaner.\n- **The Wave dock fits the theme:** bent glass, icons in your theme's colors, and the hover zoom and hop are back.\n"
 }
