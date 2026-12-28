@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/fdfe1e41-749b-49e4-b275-2f4620f6a50e
+
 <p align="center"><img src="pictures/banner.jpg" alt="Kitsune UI: six tails, six styles, one desktop" width="820"></p>
 
 # Kitsune UI
