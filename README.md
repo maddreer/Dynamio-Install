@@ -1,15 +1,10 @@
-
-
-https://github.com/user-attachments/assets/fdfe1e41-749b-49e4-b275-2f4620f6a50e
-
 <p align="center"><img src="pictures/banner.jpg" alt="Kitsune UI: six tails, six styles, one desktop" width="820"></p>
 
 # Kitsune UI
 
 A whole new desktop for Windows 10 and 11: a top bar, a dock, a start menu, desktop widgets, window tiling and its own Alt+Tab, together with a full set of programs in the same look. It was called **Dynamio** before; everything from there is still in it.
 
-<p align="center"><a href="https://raw.githubusercontent.com/maddreer/Dynamio-Install/builds/pictures/Kitsune-UI-Promo.mp4"><img src="pictures/promo-preview.webp" alt="A moving preview of the six styles; click to get the promo video" width="820"></a><br>
-<b><a href="https://raw.githubusercontent.com/maddreer/Dynamio-Install/builds/pictures/Kitsune-UI-Promo.mp4">▶ Get the promo video</a></b> (76 seconds, with sound, 9 MB download)</p>
+https://github.com/user-attachments/assets/fdfe1e41-749b-49e4-b275-2f4620f6a50e
 
 This repo holds the **installer only**; the source is private.
 
