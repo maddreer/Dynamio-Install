@@ -1,7 +1,7 @@
 {
-  "build": 78,
+  "build": 79,
   "file": "Dynamio-Setup.exe",
-  "size": 20290831,
-  "sha256": "99ecb968a9ab4e8199f415dce6475542354f9af461c79669ec2b999f5c1e5d25",
-  "notes": "- Moving the file manager and other glass windows is much smoother: the glass now follows the window without drawing the whole window again.\n- Music and lyrics widgets no longer lag. The bars, music and lyrics drew far more pictures per second than needed and slowed each other down.\n- The bouncing dots in the lyrics are gone. A small note shows when nobody is singing.\n- The report now also says how fast windows move, so any lag that is left is easier to find.\n"
+  "size": 20357158,
+  "sha256": "af47536fa60358b5eb362d7b9277dc00046a02e899afc1071e49405676aa24d3",
+  "notes": "- Lyrics are found for more songs: names with \"Album Version\", \"Remastered\" or several artists no longer stop the search.\n- When the lyrics library doesn't answer, it is asked again a little later.\n- When a song has no timed lyrics, the lyrics widget says so for a few seconds instead of just staying away.\n"
 }
