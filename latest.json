@@ -1,7 +1,7 @@
 {
-  "build": 79,
+  "build": 80,
   "file": "Dynamio-Setup.exe",
-  "size": 20357158,
-  "sha256": "af47536fa60358b5eb362d7b9277dc00046a02e899afc1071e49405676aa24d3",
-  "notes": "- Lyrics are found for more songs: names with \"Album Version\", \"Remastered\" or several artists no longer stop the search.\n- When the lyrics library doesn't answer, it is asked again a little later.\n- When a song has no timed lyrics, the lyrics widget says so for a few seconds instead of just staying away.\n"
+  "size": 20350801,
+  "sha256": "2bb97287b68c79be010b6f1aecb816933b0145c41fe93c009552c4b7b4c6a9dd",
+  "notes": "- The top bar and the dock stay while a game has the whole screen, on every monitor. Customize, \"Bar and dock in full screen games\", also has \"Other screens\" and \"Hidden\". Full screen videos still hide them.\n- Bars, docks and gauge cards draw far less: about five times less with nothing playing, half with music.\n- The same old crash is no longer reported at every start, and sending a report no longer makes the desktop stutter.\n- The Snipping Tool no longer turns on gaming mode or hides the bar.\n- A clock with seconds keeps its width, so the things next to it stand still.\n- Opening or closing an app is lighter on the dock's glass.\n"
 }
