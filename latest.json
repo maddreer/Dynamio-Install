@@ -1,7 +1,7 @@
 {
-  "build": 77,
+  "build": 78,
   "file": "Dynamio-Setup.exe",
-  "size": 20294014,
-  "sha256": "47e1e967f18c0b8917c2c5b6e475050c105296a99516b26d103630b48f5016c4",
-  "notes": "- New name and logo: Kitsune UI, with the six-tailed fox in the setup, the start menu, Task Manager and on the file manager and Recycle Bin windows. Your settings, pins and updates carry over.\n- The desktop and the WinRust tools are one program now: files, Recycle Bin, Notepad, Calculator, Photos, Player, Settings, the shortcut editor and Search open inside it. They open faster and use much less memory. Task Manager, the disk map, Registry Editor, Event Viewer, Device Manager, Disk Management, the search service, the file picker and the cameras stay separate. A switch on the Tools page turns this off.\n- If one tool crashes, only that one closes. After a graphics crash or a restart, the folders, Notepad (with unsaved text), Calculator and Settings that were open come back.\n- Restart Kitsune UI: on the Settings and System pages, in the start menu, with Ctrl+Alt+Shift+R, and when you right-click the empty desktop (Windows 11: Show more options). It also works when the bar and dock are frozen. When the graphics driver starts over, a box offers it.\n- Discord and other apps no longer list the bar, the dock and the widgets when you share a window.\n- Widgets belong to their style: each style keeps its own widgets and places. Sticky notes stay in all of them.\n- The Settings page has the whole-style row at the top. The Wave bar brings Wave's start menu, glass pop-ups and the drumming cat along on every style.\n- Alt+F4 no longer makes the dock disappear, and it closes the photo viewer. The Settings and Tools pages scroll.\n"
+  "size": 20290831,
+  "sha256": "99ecb968a9ab4e8199f415dce6475542354f9af461c79669ec2b999f5c1e5d25",
+  "notes": "- Moving the file manager and other glass windows is much smoother: the glass now follows the window without drawing the whole window again.\n- Music and lyrics widgets no longer lag. The bars, music and lyrics drew far more pictures per second than needed and slowed each other down.\n- The bouncing dots in the lyrics are gone. A small note shows when nobody is singing.\n- The report now also says how fast windows move, so any lag that is left is easier to find.\n"
 }
