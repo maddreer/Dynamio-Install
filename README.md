@@ -4,8 +4,8 @@
 
 A whole new desktop for Windows 10 and 11: a top bar, a dock, a start menu, desktop widgets, window tiling and its own Alt+Tab, together with a full set of programs in the same look. It was called **Dynamio** before; everything from there is still in it.
 
-<p align="center"><a href="pictures/Kitsune-UI-Promo.mp4"><img src="pictures/promo-preview.webp" alt="A moving preview of the six styles; click to watch the promo video" width="820"></a><br>
-<b><a href="pictures/Kitsune-UI-Promo.mp4">▶ Watch the promo video</a></b> (76 seconds, with sound)</p>
+<p align="center"><a href="https://raw.githubusercontent.com/maddreer/Dynamio-Install/builds/pictures/Kitsune-UI-Promo.mp4"><img src="pictures/promo-preview.webp" alt="A moving preview of the six styles; click to get the promo video" width="820"></a><br>
+<b><a href="https://raw.githubusercontent.com/maddreer/Dynamio-Install/builds/pictures/Kitsune-UI-Promo.mp4">▶ Get the promo video</a></b> (76 seconds, with sound, 9 MB download)</p>
 
 This repo holds the **installer only**; the source is private.
 
