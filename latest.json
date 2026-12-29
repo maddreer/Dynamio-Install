@@ -1,7 +1,7 @@
 {
-  "build": 80,
+  "build": 81,
   "file": "Dynamio-Setup.exe",
-  "size": 20350801,
-  "sha256": "2bb97287b68c79be010b6f1aecb816933b0145c41fe93c009552c4b7b4c6a9dd",
-  "notes": "- The top bar and the dock stay while a game has the whole screen, on every monitor. Customize, \"Bar and dock in full screen games\", also has \"Other screens\" and \"Hidden\". Full screen videos still hide them.\n- Bars, docks and gauge cards draw far less: about five times less with nothing playing, half with music.\n- The same old crash is no longer reported at every start, and sending a report no longer makes the desktop stutter.\n- The Snipping Tool no longer turns on gaming mode or hides the bar.\n- A clock with seconds keeps its width, so the things next to it stand still.\n- Opening or closing an app is lighter on the dock's glass.\n"
+  "size": 20382425,
+  "sha256": "a90e078b1ecf64ef9ab471f6cb0e0af621634c4b1d7041075eb60855e6af5a76",
+  "notes": "- File explorer: the blue selection box no longer gets stuck in the empty space. If the file explorer missed that you let go of the mouse button, the box stayed there and followed the pointer.\n- Games: the bar and dock go behind a full screen game again, and stay on your other monitors. Customize, \"Bar and dock in full screen games\", also has \"On top\" and \"Hidden\".\n"
 }
