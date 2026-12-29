@@ -1,7 +1,7 @@
 {
   "build": 82,
   "file": "Dynamio-Setup.exe",
-  "size": 20877405,
-  "sha256": "cd51b730f160a25ef2e369348b2fed9447a81f86ad66cc73ac5df6e91894a39f",
+  "size": 20878577,
+  "sha256": "db6e9b65abe2fad19e9ec27a33da95c59fa54dfd8068192dab5c8ae0f72c9fad",
   "notes": "- A seventh style: Coast. Dusk at the beach, with dark glass, a line of light from pink to blue, and gold numbers. Pick it on the Customize page, or as a bar for any other style.\n- It has its own top bar (the fox opens the start menu; CPU, GPU, graphics memory and network at the right), its own start menu with recent files, and its own dock with a tile for each app.\n- It has its own desktop widgets: a sunset clock, a car radio you can skip on by clicking its dial, and lyrics that light up word by word. Weather, calendar and PC stats cards can be switched on.\n- The WinRust programs wear it too. Its switches (sunset colors, dark glass, each widget) are on the Customize page.\n"
 }
