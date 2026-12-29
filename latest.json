@@ -1,7 +1,7 @@
 {
-  "build": 81,
+  "build": 82,
   "file": "Dynamio-Setup.exe",
-  "size": 20382425,
-  "sha256": "a90e078b1ecf64ef9ab471f6cb0e0af621634c4b1d7041075eb60855e6af5a76",
-  "notes": "- File explorer: the blue selection box no longer gets stuck in the empty space. If the file explorer missed that you let go of the mouse button, the box stayed there and followed the pointer.\n- Games: the bar and dock go behind a full screen game again, and stay on your other monitors. Customize, \"Bar and dock in full screen games\", also has \"On top\" and \"Hidden\".\n"
+  "size": 20877405,
+  "sha256": "cd51b730f160a25ef2e369348b2fed9447a81f86ad66cc73ac5df6e91894a39f",
+  "notes": "- A seventh style: Coast. Dusk at the beach, with dark glass, a line of light from pink to blue, and gold numbers. Pick it on the Customize page, or as a bar for any other style.\n- It has its own top bar (the fox opens the start menu; CPU, GPU, graphics memory and network at the right), its own start menu with recent files, and its own dock with a tile for each app.\n- It has its own desktop widgets: a sunset clock, a car radio you can skip on by clicking its dial, and lyrics that light up word by word. Weather, calendar and PC stats cards can be switched on.\n- The WinRust programs wear it too. Its switches (sunset colors, dark glass, each widget) are on the Customize page.\n"
 }
