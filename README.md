@@ -1,4 +1,4 @@
-<p align="center"><img src="pictures/banner.jpg" alt="Kitsune UI: six tails, six styles, one desktop" width="820"></p>
+<p align="center"><img src="pictures/banner.jpg" alt="Kitsune UI" width="820"></p>
 
 # Kitsune UI
 
@@ -14,7 +14,7 @@ This repo holds the **installer only**; the source is private.
 
 The file is still called `Dynamio-Setup.exe`, and it installs into `C:\Program Files\Dynamio`, so that older versions can update to it. You only download it once: after that, Kitsune UI updates itself from this repo.
 
-## Six styles
+## Seven styles
 
 Switch between them any time in Settings. The bar, dock, start menu, widgets and programs all change together.
 
@@ -31,9 +31,12 @@ Switch between them any time in Settings. The bar, dock, start menu, widgets and
 <td width="50%"><img src="pictures/bloom.jpg" alt="The Bloom style"><br><b>Bloom</b><br>Three islands on top, a giant clock, and a start menu that grows out of the dock.</td>
 <td width="50%"><img src="pictures/flair.jpg" alt="The Flair style"><br><b>Flair</b><br>A slim black bar in three layouts, with panels that slide out of it.</td>
 </tr>
+<tr>
+<td width="50%"><img src="pictures/coast.jpg" alt="The Coast style"><br><b>Coast</b><br>Dusk at the beach: dark glass, a line of light from pink to blue, a car radio and a sunset clock.</td>
+</tr>
 </table>
 
-*Pictures from the Kitsune UI promo video, with an example user and song.*
+*Example user and song. The pictures are from the promo video, apart from Coast, which was put together from test screenshots.*
 
 ## What's in it
 
@@ -85,4 +88,4 @@ Kitsune UI is built on [Dynamio](https://github.com/micro9854/Dynamio) and [WinR
 
 Four styles were inspired by Linux desktops: Wave by [inir-niri](https://github.com/Elvislrd/inir-niri), Cards by [end4pC](https://github.com/pctrade/end4pC), Fluid by [Caelestia](https://github.com/caelestia-dots/shell) and Flair by [minflair](https://github.com/t4lentles5/minflair). They were rebuilt from scratch for Windows, without their code or artwork.
 
-Icons and fonts: Material Symbols (Apache-2.0), Google Sans Flex (OFL) and Solar Icons by 480 Design (CC BY 4.0).
+Icons and fonts: Material Symbols (Apache-2.0), Google Sans Flex, Oswald and Roboto Condensed (OFL), and Solar Icons by 480 Design (CC BY 4.0).
