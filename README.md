@@ -32,7 +32,7 @@ Switch between them any time in Settings. The bar, dock, start menu, widgets and
 <td width="50%"><img src="pictures/flair.jpg" alt="The Flair style"><br><b>Flair</b><br>A slim black bar in three layouts, with panels that slide out of it.</td>
 </tr>
 <tr>
-<td width="50%"><img src="pictures/coast.jpg" alt="The Coast style"><br><b>Coast</b><br>Dusk at the beach: dark glass, a line of light from pink to blue, a car radio and a sunset clock.</td>
+<td width="50%"><img src="pictures/coast.jpg" alt="The Coast style"><br><b>Coast</b><br>Dusk at the beach: dark glass, a line of light from pink to blue, neon lyrics, and a little town at the bottom that grows with the music.</td>
 </tr>
 </table>
 
