@@ -1,7 +1,7 @@
 {
-  "build": 83,
+  "build": 84,
   "file": "Dynamio-Setup.exe",
-  "size": 21369783,
-  "sha256": "a1c1896dd5c3a72d30f69ef34d84917457ed50361f470d403334929bcbf493ef",
-  "notes": "- Coast now has panels of its own instead of borrowing them: weather, calendar, music, sound, quick settings and notifications all unroll from the line of light under the bar.\n- Weather: a dusk scene that follows the real sun, with the moon at night and snow or rain when it falls outside, the next hours as a line of light, and the week.\n- PC stats are a car's dashboard: two dials with needles, and lit bars for memory, graphics memory and drives.\n- The bell opens Coast's own notifications, and the speaker its own volume panel with each app.\n- The lyrics are a neon sign: hollow letters light up word by word, with a reflection in the water below.\n- The start menu has the evening scene at its foot and real folder icons.\n- The weather, calendar and PC stats cards on the desktop have Coast's own look too.\n"
+  "size": 21359061,
+  "sha256": "774004e438eb0068d6d88358836403ab48c72bd927585dc973a0556d3a4ddb14",
+  "notes": "- Coast has sound bars of its own, both on by default. Along the bottom a little town: its houses grow with the music, and their windows light up floor by floor.\n- Under the top bar, strings of lights that hang lower the louder it is.\n- Each has a switch on the Customize page. They rest while windows cover them, and go dark when the music stops.\n"
 }
