@@ -82,6 +82,8 @@ If your browser refuses to download the `.exe`, tell it to **Keep** the file. Th
 
 ## Install
 
+**Don't install WinRust first.** Its programs are already built in, and the two can't share a PC. If WinRust is there, the setup offers to remove it for you (build 88 and newer).
+
 1. Add the two exclusions above.
 2. Run **Dynamio-Setup.exe** (it needs administrator rights).
 3. If anything looks missing later, open the **Updates** page and use **Repair**. It downloads and restores anything that was removed.
