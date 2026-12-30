@@ -1,7 +1,7 @@
 {
-  "build": 86,
+  "build": 87,
   "file": "Dynamio-Setup.exe",
-  "size": 21350307,
-  "sha256": "ee6aa1a7549cffce838d776476c85d8e3cd185782f570d3784ee46d7d82b36c3",
-  "notes": "- Cameras: you stay signed in when the window is closed, hides for a game, is loaded again, or the PC is turned off. Wyze keeps part of its sign-in only as long as the tab is open; that part is now kept too, locked so that only your Windows account on this PC can read it, and put back before the page opens.\n- It is left out of problem reports and backups, and thrown away as soon as Wyze asks to sign in again. How long a sign-in lasts at most is still up to Wyze.\n"
+  "size": 21350398,
+  "sha256": "8468f475fc854a56605c8d8819a66a42aebbcf01c9b9b0108ae9877ac9fc704c",
+  "notes": "- File Explorer and the Recycle Bin: the bright purple or blue patch in the empty part of the window is gone.\n- Reports now note what happens to the mouse pointer in games while the screen is being shared.\n"
 }
