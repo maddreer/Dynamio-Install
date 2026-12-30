@@ -60,6 +60,14 @@ Switch between them any time in Settings. The bar, dock, start menu, widgets and
 | Win + / | Show every shortcut |
 | Ctrl + Alt + Shift + R | Restart Kitsune UI if it looks broken |
 
+## Goes well with Nightglass
+
+[![Nightglass playing on a Kitsune UI desktop](pictures/nightglass.jpg)](https://github.com/maddreer/Nightglass)
+
+[Nightglass](https://github.com/maddreer/Nightglass) is a free TIDAL player by the same maker. Its cover art and live lyrics show up on your desktop, and with **Match Kitsune UI** turned on in its settings, it wears the same style, glass and colors and changes when you switch. It needs a TIDAL subscription and isn't affiliated with TIDAL.
+
+**[Get Nightglass](https://github.com/maddreer/Nightglass)**
+
 ## ⚠️ Windows Defender will flag this: read before installing
 
 Kitsune UI replaces some of Windows' built-in programs (Notepad, Calculator, Registry Editor, Media Player and a few others) so they open its own versions instead. Defender treats that technique as a trojan and will quarantine part of the install. **It is a false positive**, but Defender will remove the file unless you allow it first.
