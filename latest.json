@@ -1,7 +1,7 @@
 {
-  "build": 88,
+  "build": 89,
   "file": "Dynamio-Setup.exe",
-  "size": 21338449,
-  "sha256": "3ba7b38d192a99eb26390a60156e0492c349ecaf45783769dd75a0ab75cba790",
-  "notes": "## Setup\n- If the separate WinRust is already installed, the setup now offers to remove it and carries on. Before, it only stopped with an error.\n- The message now says clearly that WinRust's programs are already built into Kitsune UI.\n"
+  "size": 23319451,
+  "sha256": "fef6308d00df513c6640ed6c93f4bff33f99d041000e5c0fca38316cdffd01eb",
+  "notes": "## WinRust 0.9.1 is in\n- File manager: the side list has sections you can fold (Quick access, Drives, Network), tabs show their icon, and a narrow window gives the address its own row.\n- File manager: network computers, batch rename, a \"Goto\" menu, date formats and smooth scrolling.\n- RAR files open like folders, the same as ZIP and 7z. Ones with a password don't open yet.\n- Files taken out of a downloaded archive keep Windows' \"from the internet\" mark, so its warnings still work.\n- Settings: a small \"Mini\" list next to the full window, a Wallpapers page, and DNS settings.\n- Settings, Notepad, Calculator, Player and Photos open where and how big you left them.\n- Many fixes from WinRust itself.\n"
 }
