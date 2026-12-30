@@ -1,7 +1,7 @@
 {
-  "build": 84,
+  "build": 85,
   "file": "Dynamio-Setup.exe",
-  "size": 21359061,
-  "sha256": "774004e438eb0068d6d88358836403ab48c72bd927585dc973a0556d3a4ddb14",
-  "notes": "- Coast has sound bars of its own, both on by default. Along the bottom a little town: its houses grow with the music, and their windows light up floor by floor.\n- Under the top bar, strings of lights that hang lower the louder it is.\n- Each has a switch on the Customize page. They rest while windows cover them, and go dark when the music stops.\n"
+  "size": 21340256,
+  "sha256": "2e423e7c26ea26d0de2a195c68c71f74591c703ac2ca45c53285858e71455406",
+  "notes": "- Glass on the main monitor now bends your real wallpaper. Wallpaper Engine does not hand its picture over there, and Windows' own wallpaper was used instead; now it is taken from another monitor that shows the same one, or from Wallpaper Engine's library.\n- Coast's lyrics look the same and take less than half the work to draw.\n- Coast's top bar no longer redraws half of every second because a number changed, and its numbers no longer push their neighbors about.\n- The start menu no longer rebuilds its list of apps in the middle of opening.\n- On smaller monitors the drop-downs, volume panel and start menu are now as large as the bar there, not oversized. In Bloom, Fluid and Flair the start menu is as before.\n- Docks and bars are only moved when they need to be, which makes opening and closing apps smoother.\n- Problem reports now say which part of the start menu or dock took long.\n"
 }
