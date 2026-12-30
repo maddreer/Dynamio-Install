@@ -1,7 +1,7 @@
 {
-  "build": 85,
+  "build": 86,
   "file": "Dynamio-Setup.exe",
-  "size": 21340256,
-  "sha256": "2e423e7c26ea26d0de2a195c68c71f74591c703ac2ca45c53285858e71455406",
-  "notes": "- Glass on the main monitor now bends your real wallpaper. Wallpaper Engine does not hand its picture over there, and Windows' own wallpaper was used instead; now it is taken from another monitor that shows the same one, or from Wallpaper Engine's library.\n- Coast's lyrics look the same and take less than half the work to draw.\n- Coast's top bar no longer redraws half of every second because a number changed, and its numbers no longer push their neighbors about.\n- The start menu no longer rebuilds its list of apps in the middle of opening.\n- On smaller monitors the drop-downs, volume panel and start menu are now as large as the bar there, not oversized. In Bloom, Fluid and Flair the start menu is as before.\n- Docks and bars are only moved when they need to be, which makes opening and closing apps smoother.\n- Problem reports now say which part of the start menu or dock took long.\n"
+  "size": 21350307,
+  "sha256": "ee6aa1a7549cffce838d776476c85d8e3cd185782f570d3784ee46d7d82b36c3",
+  "notes": "- Cameras: you stay signed in when the window is closed, hides for a game, is loaded again, or the PC is turned off. Wyze keeps part of its sign-in only as long as the tab is open; that part is now kept too, locked so that only your Windows account on this PC can read it, and put back before the page opens.\n- It is left out of problem reports and backups, and thrown away as soon as Wyze asks to sign in again. How long a sign-in lasts at most is still up to Wyze.\n"
 }
