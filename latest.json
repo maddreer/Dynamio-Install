@@ -1,7 +1,7 @@
 {
-  "build": 87,
+  "build": 88,
   "file": "Dynamio-Setup.exe",
-  "size": 21350398,
-  "sha256": "8468f475fc854a56605c8d8819a66a42aebbcf01c9b9b0108ae9877ac9fc704c",
-  "notes": "- File Explorer and the Recycle Bin: the bright purple or blue patch in the empty part of the window is gone.\n- Reports now note what happens to the mouse pointer in games while the screen is being shared.\n"
+  "size": 21338449,
+  "sha256": "3ba7b38d192a99eb26390a60156e0492c349ecaf45783769dd75a0ab75cba790",
+  "notes": "## Setup\n- If the separate WinRust is already installed, the setup now offers to remove it and carries on. Before, it only stopped with an error.\n- The message now says clearly that WinRust's programs are already built into Kitsune UI.\n"
 }
