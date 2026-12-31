@@ -1,7 +1,7 @@
 {
-  "build": 89,
+  "build": 90,
   "file": "Dynamio-Setup.exe",
-  "size": 23319451,
-  "sha256": "fef6308d00df513c6640ed6c93f4bff33f99d041000e5c0fca38316cdffd01eb",
-  "notes": "## WinRust 0.9.1 is in\n- File manager: the side list has sections you can fold (Quick access, Drives, Network), tabs show their icon, and a narrow window gives the address its own row.\n- File manager: network computers, batch rename, a \"Goto\" menu, date formats and smooth scrolling.\n- RAR files open like folders, the same as ZIP and 7z. Ones with a password don't open yet.\n- Files taken out of a downloaded archive keep Windows' \"from the internet\" mark, so its warnings still work.\n- Settings: a small \"Mini\" list next to the full window, a Wallpapers page, and DNS settings.\n- Settings, Notepad, Calculator, Player and Photos open where and how big you left them.\n- Many fixes from WinRust itself.\n"
+  "size": 23337325,
+  "sha256": "a7ea794d6d5039768e8fbc23beba4271e1fe15397119a232b85caacd7c334efa",
+  "notes": "## One-piece windows\n- Minimize, expand and close are now part of the window itself in every WinRust program, instead of a separate bar on top. They follow your style and its glass.\n- File explorer and Notepad: the tabs sit in that same strip. Drag the empty part to move the window, double-click it to expand.\n- Calculator, Registry Editor, Event Viewer, Device Manager and Disk Management: the menus are in the strip too.\n- Settings has the same new buttons.\n- WinRust Shortcuts: a thin scroll bar that matches the style.\n"
 }
