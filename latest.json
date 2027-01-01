@@ -1,7 +1,7 @@
 {
-  "build": 90,
+  "build": 91,
   "file": "Dynamio-Setup.exe",
-  "size": 23337325,
-  "sha256": "a7ea794d6d5039768e8fbc23beba4271e1fe15397119a232b85caacd7c334efa",
-  "notes": "## One-piece windows\n- Minimize, expand and close are now part of the window itself in every WinRust program, instead of a separate bar on top. They follow your style and its glass.\n- File explorer and Notepad: the tabs sit in that same strip. Drag the empty part to move the window, double-click it to expand.\n- Calculator, Registry Editor, Event Viewer, Device Manager and Disk Management: the menus are in the strip too.\n- Settings has the same new buttons.\n- WinRust Shortcuts: a thin scroll bar that matches the style.\n"
+  "size": 23584978,
+  "sha256": "768df26b641e3d7c680bfb89972f40d8ee252c3fbab7a87c770a740296c11f0c",
+  "notes": "**New: a big one**\n\n- **All your windows on one screen**: Win+Tab. Type to find one, click to go there, and switch or add desktops along the bottom.\n- **Lock screen in your style**: each of the seven styles has its own. Use the lock button or Win+Alt+L. You still sign in with Windows. It can also come up by itself when you are away (off until you switch it on).\n- **Drop files on dock icons** to open them with that app. Drop a program between the icons to pin it.\n- **Copy text out of pictures**: Win+Shift+X, then pick an area. It is also a button in the screenshot tool.\n- **Pixel ruler**: on the Tools page. Point at something to measure it, or drag. The size is copied.\n- **Stocks widget**: under Widgets, Today. Pick your symbols on the Tools page.\n- **Windows Terminal in your style**: switch it on at the bottom of the Customize page.\n\nEach one has an off switch on the Customize page or is only there when you use it.\n"
 }
