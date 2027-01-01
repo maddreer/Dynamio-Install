@@ -1,7 +1,7 @@
 {
-  "build": 91,
+  "build": 92,
   "file": "Dynamio-Setup.exe",
-  "size": 23584978,
-  "sha256": "768df26b641e3d7c680bfb89972f40d8ee252c3fbab7a87c770a740296c11f0c",
-  "notes": "**New: a big one**\n\n- **All your windows on one screen**: Win+Tab. Type to find one, click to go there, and switch or add desktops along the bottom.\n- **Lock screen in your style**: each of the seven styles has its own. Use the lock button or Win+Alt+L. You still sign in with Windows. It can also come up by itself when you are away (off until you switch it on).\n- **Drop files on dock icons** to open them with that app. Drop a program between the icons to pin it.\n- **Copy text out of pictures**: Win+Shift+X, then pick an area. It is also a button in the screenshot tool.\n- **Pixel ruler**: on the Tools page. Point at something to measure it, or drag. The size is copied.\n- **Stocks widget**: under Widgets, Today. Pick your symbols on the Tools page.\n- **Windows Terminal in your style**: switch it on at the bottom of the Customize page.\n\nEach one has an off switch on the Customize page or is only there when you use it.\n"
+  "size": 23765805,
+  "sha256": "d083561af1e79bfa61379d0f3306b08bf2ff71b172b1e4b15ffca35d07911976",
+  "notes": "**New**\n\n- **Side rails** (off until you switch them on, on the Customize page): your browser's bookmarks at the left, and Discord, WhatsApp, Telegram, Gmail and others at the right with their unread counts. They come out when you rest the pointer at the edge, or stay there always. Works with Chrome, Brave, Edge, Opera, Vivaldi and Oxide.\n- **Fox buddies on the dock**: a little fox for Claude Code, Codex and Gemini, if you use them on this PC. They sleep, type, cheer when they are done and wave when they need you. Click one to hear how it is going. Off switch on the Customize page.\n- **Welcome tour**: type \"tour\" in the start menu. New PCs get it once by themselves.\n\nThe foxes only look at whether a helper is working. Nothing you or it wrote is kept or sent.\n"
 }
