@@ -1,7 +1,7 @@
 {
-  "build": 92,
+  "build": 93,
   "file": "Dynamio-Setup.exe",
-  "size": 23765805,
-  "sha256": "d083561af1e79bfa61379d0f3306b08bf2ff71b172b1e4b15ffca35d07911976",
-  "notes": "**New**\n\n- **Side rails** (off until you switch them on, on the Customize page): your browser's bookmarks at the left, and Discord, WhatsApp, Telegram, Gmail and others at the right with their unread counts. They come out when you rest the pointer at the edge, or stay there always. Works with Chrome, Brave, Edge, Opera, Vivaldi and Oxide.\n- **Fox buddies on the dock**: a little fox for Claude Code, Codex and Gemini, if you use them on this PC. They sleep, type, cheer when they are done and wave when they need you. Click one to hear how it is going. Off switch on the Customize page.\n- **Welcome tour**: type \"tour\" in the start menu. New PCs get it once by themselves.\n\nThe foxes only look at whether a helper is working. Nothing you or it wrote is kept or sent.\n"
+  "size": 23982627,
+  "sha256": "d8a4e73390efcf4fcfe921c77569b9ccd540825fc96b05cfb6f3546ee789d706",
+  "notes": "## Build 93\n\n**New**\n- **Share with your phone**: scan the code on screen with your phone's camera and send pictures and files both ways over your own Wi-Fi. Nothing to install on the phone, nothing goes over the internet. Your PC asks you each time before it takes anything, and sharing stops when you close the window. Files land in Downloads, in \"From your phone\".\n- **LocalSend**: a switch in the same window lets the free LocalSend phone app find this PC. Off at first.\n- **What song is this?**: shows the song your player or browser is playing, with Copy, Find on TIDAL and YouTube, and what was heard since you signed in. It stays on your PC and is forgotten when you sign out.\n- **Hold a key and talk**: hold Right Ctrl or Right Alt, speak, let go. Uses Windows' own voice typing. Off at first; turn it on in Customize.\n\n**Where**\n- Type \"phone\" or \"what song\" in the start menu, or use the Tools tiles.\n"
 }
