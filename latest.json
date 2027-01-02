@@ -1,7 +1,7 @@
 {
-  "build": 93,
+  "build": 94,
   "file": "Dynamio-Setup.exe",
-  "size": 23982627,
-  "sha256": "d8a4e73390efcf4fcfe921c77569b9ccd540825fc96b05cfb6f3546ee789d706",
-  "notes": "## Build 93\n\n**New**\n- **Share with your phone**: scan the code on screen with your phone's camera and send pictures and files both ways over your own Wi-Fi. Nothing to install on the phone, nothing goes over the internet. Your PC asks you each time before it takes anything, and sharing stops when you close the window. Files land in Downloads, in \"From your phone\".\n- **LocalSend**: a switch in the same window lets the free LocalSend phone app find this PC. Off at first.\n- **What song is this?**: shows the song your player or browser is playing, with Copy, Find on TIDAL and YouTube, and what was heard since you signed in. It stays on your PC and is forgotten when you sign out.\n- **Hold a key and talk**: hold Right Ctrl or Right Alt, speak, let go. Uses Windows' own voice typing. Off at first; turn it on in Customize.\n\n**Where**\n- Type \"phone\" or \"what song\" in the start menu, or use the Tools tiles.\n"
+  "size": 26557628,
+  "sha256": "c19bc654bbbb8f9f4e66d1b905260cab5a590dd4e0f937fbeec750920d7a1df7",
+  "notes": "## Build 94\n\n**Three new styles: Crystal, Gothic and Pixie**\n- **Crystal**: dark glass with wavy edges, rainbow rims and water light.\n- **Gothic**: black glass in silver filigree with ruby stones, arched window tracery and blackletter numbers.\n- **Pixie**: rose glass with gold vines, blossoms and stars.\n- Each has its own bar, dock, start menu, panels, clock, music player, lyrics, PC stats, sound bars, lock screen and nine-tailed fox. WinRust windows match.\n- The glass ripples where your mouse comes in, bends when you drag a widget, and trembles as a menu opens. The fox opens its tails. It is still while nothing happens.\n- **Use this style's wallpaper**: a button in Customize. Your wallpaper stays as it is until you press it.\n- Every part has its own switch in Customize, including one for all the motion.\n- Their bar can be used with any other style: pick \"Glass\" in the list of bars.\n\nThe other seven styles are as they were.\n"
 }
